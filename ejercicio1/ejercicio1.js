@@ -1,5 +1,6 @@
 // Ejercicio 1: Calcula el doble de un número
 
+
 //Enunciado:
 //En este ejercicio, practicarás el uso de variables y operadores aritméticos. Debes escribir un programa en JavaScript que:
 //1. Solicite al usuario que ingrese un número cualquiera.
